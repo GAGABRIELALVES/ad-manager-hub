@@ -1,0 +1,29 @@
+export const CONFIG = {
+  FB_API_VERSION: "v22.0",
+  DEFAULT_DATE_PRESET: "last_30d",
+  DEFAULT_INSIGHTS_FIELDS: [
+    "impressions", "clicks", "spend", "ctr", "cpc", "cpm",
+    "reach", "frequency", "actions", "cost_per_action_type",
+  ],
+  BLEEDER_CTR_THRESHOLD: 1.0,
+  BLEEDER_MIN_SPEND: 10,
+  WINNER_CTR_THRESHOLD: 1.5,
+  MAX_SCALE_PERCENT: 20,
+  SCALE_WAIT_DAYS: 3,
+  FATIGUE_CTR_DROP_PERCENT: 20,
+  FATIGUE_CTR_DROP_DAYS: 3,
+  FATIGUE_FREQUENCY_MAX: 3.5,
+  FATIGUE_CPC_INCREASE_PERCENT: 15,
+  PRIMARY_TEXT_HOOK_LIMIT: 125,
+  PRIMARY_TEXT_MAX: 2200,
+  HEADLINE_MAX: 40,
+  DESCRIPTION_MAX: 30,
+};
+
+export const FEATURES = {
+  AI_DIAGNOSTIC: true,
+  AI_COPY_GENERATOR: true,
+  AI_OPTIMIZER: true,
+  AUDIENCE_MANAGEMENT: true,
+  MEDIA_UPLOAD: true,
+};

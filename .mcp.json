@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "fb-ads": {
+      "command": "c:\\Users\\ghmba\\OneDrive\\Documentos\\Viver de IA\\Projetos\\FB-ADS\\facebook-ads-mcp-server\\venv\\Scripts\\python.exe",
+      "args": [
+        "c:\\Users\\ghmba\\OneDrive\\Documentos\\Viver de IA\\Projetos\\FB-ADS\\facebook-ads-mcp-server\\server.py",
+        "--fb-token",
+        "EAARtEDbU9rgBQ7WO9fhWijT3R8Fa6jsotDVjdZCVqLeMQlSU2bIDhwA0fQZBdizYoW22CDAM3z3nmZCcuk0zvRIHl9sCTu4ty0KVQCfzeOhxvwnZA244ykSQKoq85BsLHO5uCZCsF4WdWfVpgkEPtfv4J7LmIz8mzZCZBge7ug6CX2CKG4DUBpUQftBxuGJx2EaMtZAvtcwTdnzsRmMts9lOmOfa"
+      ]
+    }
+  }
+}
